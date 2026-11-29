@@ -29,11 +29,11 @@ public class Driver03 {
 		String name = null;
 		Optional<String> defaultName = null;
 		if (name == null) {
-			defaultName = Optional.empty();
+			defaultName = Optional.empty(); // giving empty value or we can say adding default value
 		} else {
-			defaultName = Optional.of(name);
+			defaultName = Optional.of(name); // converting the String into Optional type...
 		}
 		
-		return defaultName;
+		return defaultName; // returns optional type
 	}
 }
