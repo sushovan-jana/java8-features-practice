@@ -25,6 +25,7 @@ public class Driver03 {
 		}
 	} 
 	
+	@SuppressWarnings("unused")
 	public static Optional<String> getName() {
 		String name = null;
 		Optional<String> defaultName = null;
